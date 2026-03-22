@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruth Perez | Portfolio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+</style>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI', sans-serif;
+  background:#f4f6f8;
+  color:#333;
+  line-height:1.6;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+header{
+  text-align:center;
+  padding:60px 20px;
+  background:white;
+}
+
+header img{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:20px;
+}
+
+header h1{
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+section{
+  margin-top:60px;
+}
+
+section h2{
+  font-size:22px;
+  margin-bottom:25px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  margin-bottom:20px;
+}
+
+.small{
+  font-size:14px;
+  color:#777;
+  margin-bottom:10px;
+}
+
+.project-img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:6px;
+  margin-bottom:15px;
+  cursor:pointer;
+}
+
+.cert-img{
+  width:120px;
+  height:120px;
+  object-fit:cover;
+  border-radius:6px;
+  cursor:pointer;
+  transition:0.3s;
+  margin-top:15px;
+}
+
+.cert-img:hover{
+  transform:scale(1.05);
+}
+
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.skill{
+  background:#e9eef3;
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:14px;
+}
+
+.contact{
+  text-align:center;
+  margin-top:60px;
+}
+
+.contact a{
+  text-decoration:none;
+  color:#333;
+  margin:0 10px;
+  font-size:20px;
+}
+
+footer{
+  text-align:center;
+  margin-top:60px;
+  padding:20px;
+  font-size:14px;
+  color:#777;
+}
+
+.modal{
+  display:none;
+  position:fixed;
+  z-index:999;
+  padding-top:80px;
+  left:0;
+  top:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+}
+
+.modal-content{
+  display:block;
+  margin:auto;
+  max-width:80%;
+  max-height:80%;
+  border-radius:8px;
+}
+
+.close{
+  position:absolute;
+  top:30px;
+  right:50px;
+  color:white;
+  font-size:40px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="ruth.jpeg" alt="Ruth Perez">
+  <h1>Ruth Perez</h1>
+  <p>Associate in Computer Technology student with knowledge in web development,
+  troubleshooting, and CCTV installation.</p>
+</header>
+
+<div class="container">
+
+<section>
+  <h2>Work Experience</h2>
+  <div class="card">
+    <h3>IT Intern / Technical Assistant</h3>
+    <div class="small">Wildcards Computer System • January 2026 - Present</div>
+    <ul>
+      <li>Internet installation assistance</li>
+      <li>CCTV setup and configuration</li>
+      <li>Site surveys and technical assessment</li>
+      <li>Client coordination</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="card">
+    <img src="sc.png" class="project-img" alt="BPC Scheduling System" onclick="openModal(this.src)">
+    <h3>BPC Scheduling System</h3>
+    <div class="small">HTML • CSS • JavaScript</div>
+    <p>Scheduling management system for organizing appointments efficiently.</p>
+  </div>
+
+  <div class="card">
+    <img src="jerj.jpg" class="project-img" alt="Payroll System" onclick="openModal(this.src)">
+    <h3>JERJ & CO. Payroll System</h3>
+    <div class="small">HTML • CSS • JavaScript</div>
+    <p>Payroll and attendance tracking system for improved efficiency.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Trainings & Seminars</h2>
+
+  <div class="card">
+    <h3>DHCA – IPVSS</h3>
+    <div class="small">IP Video Surveillance System Certified Associate</div>
+    <p>Dahua Technology • 1 Day Certification • Calumpit, Bulacan</p>
+    <img src="ipvss.jpg" class="cert-img" onclick="openModal(this.src)">
+  </div>
+
+  <div class="card">
+    <h3>DHCA – DoLynk</h3>
+    <div class="small">Cloud Management System Certified Associate</div>
+    <p>Dahua Technology • 1 Day Certification • Calumpit, Bulacan</p>
+    <img src="dolynk.jpg" class="cert-img" onclick="openModal(this.src)">
+  </div>
+
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <h3>Education</h3>
+    <ul class="edu-list">
+      <li>
+        <span class="edu-degree">Associate in Computer Technology in Information System</span>
+        <span class="edu-school">Bulacan Polytechnic College</span>
+        <span class="edu-year">2024 – Present</span>
+      </li>
+      <li>
+        <span class="edu-degree">Senior High School</span>
+        <span class="edu-school">Balagtas National Agricultural High School</span>
+
+      </li>
+      <li>
+        <span class="edu-degree">Junior High School</span>
+        <span class="edu-school">Balagtas National Agricultural High School</span>
+        <span class="edu-year">2018 – 2022</span>
+      </li>
+      <li>
+        <span class="edu-degree">Elementary</span>
+        <span class="edu-school">Borol 2nd Elememtary School</span>
+        <span class="edu-year">2013 – 2018</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">Web Development</div>
+    <div class="skill">Basic Programming</div>
+    <div class="skill">Basic Networking</div>
+    <div class="skill">CCTV Installation</div>
+  </div>
+</section>
+
+<div class="contact">
+  <h2>Contact</h2>
+  <p>rp443738@gmail.com</p>
+  <a href="#"><i class="bi bi-instagram"></i></a>
+  <a href="#"><i class="bi bi-github"></i></a>
+  <a href="#"><i class="bi bi-linkedin"></i></a>
+</div>
+
+<footer>
+  © 2026 Ruth Perez
+</footer>
+
+</div>
+
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImg">
+</div>
+
+<script>
+function openModal(src){
+  document.getElementById("imageModal").style.display="block";
+  document.getElementById("modalImg").src=src;
+}
+
+function closeModal(){
+  document.getElementById("imageModal").style.display="none";
+}
+</script>
+
+</body>
+</html>
